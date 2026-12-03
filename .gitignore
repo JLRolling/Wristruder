@@ -1,0 +1,22 @@
+# Build & IDE
+.gradle/
+build/
+target/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Android / Wear OS signing & secrets (NEVER COMMIT!)
+local.properties
+*.jks
+*.keystore
+*.p12
+key.properties
+google-services.json
+
+# Logs & temp
+*.log
+*.tmp
