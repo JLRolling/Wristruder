@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/assets/logo.png" alt="Wristruder Logo" width="180" />
+  <img src="docs/assets/banner.jpg" alt="Wristruder Banner" width="100%" />
 </p>
 
 <h1 align="center">Wristruder</h1>
 
 <p align="center">
   <strong>Klipper & Moonraker command center on your wrist.</strong><br/>
-  Built for circular OLED Wear OS smartwatches with native IDEX & multi-toolhead support.
+  Wear OS smartwatch controller built for single- and multi-toolhead (IDEX / Toolchanger) 3D printers.
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@
 ## ✨ Features
 
 * **Multi-Toolhead Ready:** Native support for **IDEX** (`Single` / `Copy` / `Mirror`, `T0`/`T1`) and multi-extruder setups.
-* **KNOMI-Style Standby:** Expressive animated status face with live nozzle & bed telemetry.
-* **Live Telemetry & Charts:** Real-time temperature graphs (`T0`, `T1`, `Bed`, host sensors like RPi/MCU).
+* **Animated Standby Face:** Expressive status face with live nozzle and bed telemetry at a glance.
+* **Live Telemetry & Charts:** Real-time temperature graphs (`T0`, `T1`, `Bed`, and host/MCU sensors like RPi).
 * **Full Machine Control:**
   * Independent axis jogging (`X`, `Y`, `Z`), homing (`G28`, `Z-TILT`, `ABL`), and `Motors Off (M84)`.
   * Live tuning: `Z-Offset`, `Speed`, `Flow`, `Fans`, and `Chamber LED` / `LED Effects`.
@@ -60,7 +60,7 @@ This software sends real-time motion, heating, and emergency commands to physica
 
 ## 🤝 Contributing & Bug Reports
 
-Found a UI clipping issue on your watch or a Moonraker edge case?  
+Found a UI issue on your watch or a Moonraker edge case?  
 Check [CONTRIBUTING.md](CONTRIBUTING.md) and open an issue using the templates in the **Issues** tab.
 
 ## 📄 License
