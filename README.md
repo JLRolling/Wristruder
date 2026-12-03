@@ -27,7 +27,7 @@
   * Independent axis jogging (`X`, `Y`, `Z`), homing (`G28`, `Z-TILT`, `ABL`), and `Motors Off (M84)`.
   * Live tuning: `Z-Offset`, `Speed`, `Flow`, `Fans`, and `Chamber LED` / `LED Effects`.
   * `G-code Files`, `Spoolman` integration, `Macros`, and live `Chamber Cam` preview.
-* **Hardware Safety First:** Cold-extrusion interlocks and protected emergency stop (`M112`).
+* **Hardware Safety First:** Cold-extrusion and motion interlocks and protected emergency stop (`M112`).
 
 ---
 
