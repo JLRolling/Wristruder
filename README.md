@@ -44,10 +44,10 @@
 - [x] Core Moonraker WebSocket connection & multi-printer support
 - [x] IDEX controls (`T0`/`T1`, `Single`/`Copy`/`Mirror`) & Spoolman
 - [x] Live camera feed & LED effects
-- [ ] **Global Zero-Navigation E-STOP** & full hardware safety interlocks
-- [ ] **2D Bed Mesh (ABL) Heatmap** viewer
-- [ ] Rotary input (Digital Crown / Bezel) support for precise tuning
-- [ ] Wear OS Tiles, Complications & Ongoing Activity notifications
+- [x] **Global Zero-Navigation E-STOP** & full hardware safety interlocks
+- [x] **2D Bed Mesh (ABL) Heatmap** viewer
+- [x] Rotary input (Digital Crown / Bezel) support for precise tuning
+- [x] Wear OS Tiles, Complications & Ongoing Activity notifications
 - [ ] Google Play Store Closed Beta release
 
 ---
