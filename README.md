@@ -62,6 +62,27 @@ Captured on a real Samsung Galaxy Watch6 Classic (`SM_R960`, 480x480) connected 
 
 ---
 
+## 📲 Installation (Closed Beta APK)
+
+Download the latest signed `.apk` from the [**Releases**](https://github.com/JLRolling/Wristruder/releases/latest) page.
+
+### Option A — From your Android phone (no PC required)
+1. On your watch, open **Settings → About watch → Software information** and tap **Software version** (or **Build number**) 7 times to enable **Developer options**.
+2. Go to **Settings → Developer options** and enable **ADB debugging** and **Debug over Wi-Fi** (or **Wireless debugging**). Note the watch's IP address and port.
+3. On your phone, install **Wear Installer 2** (or **Bugjaeger**) from Google Play, select the downloaded `Wristruder-v1.0.0-beta.apk`, enter your watch IP/port, and install.
+
+### Option B — From a PC via ADB
+1. Enable **Developer options → ADB debugging → Wireless debugging** on your watch (keep the watch and PC on the same Wi-Fi network).
+2. Pair and connect (use the pairing code & port shown under **Wireless debugging → Pair new device** on Wear OS 4+):
+   ```powershell
+   adb pair <WATCH_IP>:<PAIR_PORT>
+   adb connect <WATCH_IP>:<CONNECT_PORT>
+   adb install -r Wristruder-v1.0.0-beta.apk
+   ```
+3. *(Recommended)* Disable **ADB debugging** in Developer options once installation finishes.
+
+---
+
 ## 🗺 Roadmap (Towards Google Play Beta)
 
 - [x] Core Moonraker WebSocket connection & multi-printer support
