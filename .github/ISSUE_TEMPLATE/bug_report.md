@@ -6,10 +6,16 @@ labels: bug
 ---
 
 **Watch model & Wear OS version:**
-<!-- e.g. Pixel Watch 3, Wear OS 5 -->
+<!-- e.g. Galaxy Watch6 Classic (SM_R960), Wear OS 5 / Pixel Watch 3 -->
 
-**Printer setup:**
-<!-- e.g. Voron Tridex (IDEX), Moonraker v0.9.x -->
+**Wristruder version:**
+<!-- e.g. 1.0.0 Closed Beta (see Printers & Settings -> About Wristruder) -->
+
+**Connection mode & printer setup:**
+<!-- e.g. LAN HTTP/WS, HTTPS/WSS, or Demo Mode; Voron Tridex (IDEX), Moonraker v0.9.x -->
+
+**Chamber setup (if any):**
+<!-- e.g. heater_generic chamber, temperature_sensor chamber, or None -->
 
 **Describe the bug:**
 A clear description of what happened.
@@ -20,4 +26,4 @@ A clear description of what happened.
 3. See error
 
 **Screenshots:**
-If applicable, attach a screenshot showing the UI or error.
+If applicable, attach a screenshot showing the UI clipping or error.
